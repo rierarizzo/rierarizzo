@@ -12,15 +12,16 @@
 
 I'm a Backend Engineer with **6 years of experience** designing, building, and supporting production microservices in banking and fintech. I work end to end on backend services — design, development, testing, deployment, and production support — mainly with **Java**, **Spring Boot**, and **AWS**.
 
-I'm currently expanding into **Go** and **AI-adjacent systems**: LLM tooling, agents, and the observability and security they need to be reliable in production.
+I also build with **Go** and **AI agents** using **Strands Agents** and **Amazon Bedrock**, with a focus on reliable, observable workflows.
 
-- Backend development with **Java**, **Spring Boot**, **REST and gRPC APIs**, and **microservices**
-- Cloud infrastructure on **AWS**: **ECS, ECR, DynamoDB, CloudFormation, CDK, CloudWatch**
-- Containers and delivery with **Docker**, **Azure DevOps**, and **CI/CD**
-- Relational data with **MySQL**, **SQL**, and data modeling
-- Additional experience with **Python**, **TypeScript**, and **Angular**
-- Currently learning: **Go** (concurrency, `context`, `errgroup`, testing), **AI agents** (**Strands Agents**, **Amazon Bedrock**), and **observability** (**Prometheus**, **Grafana**, **OpenTelemetry**)
-- AI/ML background: **ML Engineer program at Anyone AI** (Jan–Jun 2025)
+- **Backend:** Java, Spring Boot, REST and gRPC APIs, microservices
+- **Go:** concurrent services and CLI tools
+- **AI agents:** Strands Agents, Amazon Bedrock
+- **Cloud:** AWS (ECS, ECR, DynamoDB, CloudFormation, CDK, CloudWatch)
+- **Delivery:** Docker, Azure DevOps, CI/CD
+- **Data:** MySQL, SQL, data modeling
+- **Also:** Python, TypeScript, Angular, Kotlin, Rust
+- **AI/ML background:** ML Engineer program at **Anyone AI** (Jan–Jun 2025)
 
 ## Tech Stack
 
@@ -33,6 +34,8 @@ I'm currently expanding into **Go** and **AI-adjacent systems**: LLM tooling, ag
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=aws" height="55" alt="AWS" />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ai" height="55" alt="AI Agents" />
+  <img width="12" />
   <img src="https://skillicons.dev/icons?i=docker" height="55" alt="Docker" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=mysql" height="55" alt="MySQL" />
@@ -42,17 +45,21 @@ I'm currently expanding into **Go** and **AI-adjacent systems**: LLM tooling, ag
   <img src="https://skillicons.dev/icons?i=ts" height="55" alt="TypeScript" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=angular" height="55" alt="Angular" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=kotlin" height="55" alt="Kotlin" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=rust" height="55" alt="Rust" />
 </div>
 
 ## Core Areas
 
 <p align="center">
-  Backend Systems · Microservices · Cloud Infrastructure · AI Agents · Observability · CI/CD
+  Backend Systems · Microservices · Cloud Infrastructure · AI Agents · Go Services · CI/CD
 </p>
 
 ## Connect
 
-Open to remote backend roles and conversations about Go, AWS, and AI agents.
+Open to remote backend roles with **Java** or **Go**, and conversations about AWS and AI agents.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/kenethrrizzo/" target="_blank">
