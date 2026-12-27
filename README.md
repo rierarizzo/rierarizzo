@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Keneth Riera</h1>
 
 <p align="center">
-  Software Engineer with experience in backend development and cloud infrastructure, currently focused on Data Engineering.
+  <strong>Backend Engineer</strong> · Java &amp; Spring Boot · Go · AWS · AI Agents
 </p>
 
 <p align="center">
@@ -10,40 +10,49 @@
 
 ## About me
 
-I'm a Software Engineer with a background in **backend development and cloud infrastructure**, currently expanding my experience in **Data Engineering**.
+I'm a Backend Engineer with **6 years of experience** designing, building, and supporting production microservices in banking and fintech. I work end to end on backend services — design, development, testing, deployment, and production support — mainly with **Java**, **Spring Boot**, and **AWS**.
 
-I enjoy building data pipelines, working with relational databases, automating workflows, and designing reliable backend systems.
+I'm currently expanding into **Go** and **AI-adjacent systems**: LLM tooling, agents, and the observability and security they need to be reliable in production.
 
-* Data pipelines and automation with **Python** and **SQL**
-* Data modeling and relational databases with **PostgreSQL**
-* Cloud infrastructure and services with **AWS**
-* Containerized environments with **Docker**
-* Backend development with **Java** and **Spring Boot**
-* Currently learning and building projects with **Apache Airflow** and data processing technologies
+- Backend development with **Java**, **Spring Boot**, **REST and gRPC APIs**, and **microservices**
+- Cloud infrastructure on **AWS**: **ECS, ECR, DynamoDB, CloudFormation, CDK, CloudWatch**
+- Containers and delivery with **Docker**, **Azure DevOps**, and **CI/CD**
+- Relational data with **MySQL**, **SQL**, and data modeling
+- Additional experience with **Python**, **TypeScript**, and **Angular**
+- Currently learning: **Go** (concurrency, `context`, `errgroup`, testing), **AI agents** (**Strands Agents**, **Amazon Bedrock**), and **observability** (**Prometheus**, **Grafana**, **OpenTelemetry**)
+- AI/ML background: **ML Engineer program at Anyone AI** (Jan–Jun 2025)
 
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="55" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=java" height="55" alt="Java" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="55" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=spring" height="55" alt="Spring Boot" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=go" height="55" alt="Go" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=aws" height="55" alt="AWS" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=docker" height="55" alt="Docker" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="55" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="55" alt="MySQL" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=spring" height="55" alt="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ts" height="55" alt="TypeScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=angular" height="55" alt="Angular" />
 </div>
 
 ## Core Areas
 
 <p align="center">
-  Data Pipelines · ETL/ELT · Data Modeling · Backend Systems · Cloud Infrastructure · Workflow Automation
+  Backend Systems · Microservices · Cloud Infrastructure · AI Agents · Observability · CI/CD
 </p>
 
 ## Connect
+
+Open to remote backend roles and conversations about Go, AWS, and AI agents.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/kenethrrizzo/" target="_blank">
