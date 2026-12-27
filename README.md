@@ -19,7 +19,7 @@ I also build with **Go** and **AI agents** using **Strands Agents** and **Amazon
 - **AI agents:** Strands Agents, Amazon Bedrock
 - **Cloud:** AWS (ECS, ECR, DynamoDB, CloudFormation, CDK, CloudWatch)
 - **Delivery:** Docker, Azure DevOps, CI/CD
-- **Data:** MySQL, SQL, data modeling
+- **Data:** PostgreSQL, MySQL, SQL, data modeling
 - **Also:** Python, TypeScript, Angular, Kotlin, Rust
 - **AI/ML background:** ML Engineer program at **Anyone AI** (Jan–Jun 2025)
 
@@ -27,8 +27,8 @@ I also build with **Go** and **AI agents** using **Strands Agents** and **Amazon
 
 <div align="center">
   <img
-    src="https://skillicons.dev/icons?i=java,spring,go,aws,docker,mysql,py,ts,angular,kotlin,rust&perline=11"
-    alt="Java, Spring Boot, Go, AWS, Docker, MySQL, Python, TypeScript, Angular, Kotlin, Rust"
+    src="https://skillicons.dev/icons?i=java,spring,go,aws,docker,postgres,mysql,py,ts,angular,kotlin,rust&perline=12"
+    alt="Java, Spring Boot, Go, AWS, Docker, PostgreSQL, MySQL, Python, TypeScript, Angular, Kotlin, Rust"
   />
 </div>
 
