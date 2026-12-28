@@ -51,13 +51,3 @@ Open to remote backend roles with **Java** or **Go**, and conversations about AW
     />
   </a>
 </div>
-
-## GitHub Activity
-
-<div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=rierarizzo&locale=en&mode=daily&theme=dracula&hide_border=true&border_radius=5"
-    height="150"
-    alt="GitHub streak"
-  />
-</div>
